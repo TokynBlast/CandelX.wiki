@@ -8,3 +8,19 @@ Along with an EXE file.
 ## Hobby Hobbyist
 Hobby Hobbyist has been a huge help, from fixing small bugs, to fixing large ones.
 CandelX would not be where it is today without them.
+
+## CandelX Download Guide
+Install Python from [here](python.org/downloads) (Administrator is not required)
+The way to open Run can vary
+Windows:
+Windows + R
+Mac:
+Command+R
+Other:
+Open a terminal
+
+1. pip install tkinter
+2. re-open the terminal/run if it closed
+3. pip install pillow
+4. Open the CandelX folder
+5. Run CandelX.py
