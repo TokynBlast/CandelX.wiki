@@ -10,6 +10,11 @@ Hobby Hobbyist has been a huge help, from fixing small bugs, to fixing large one
 CandelX would not be where it is today without them.
 
 ## CandelX Download Guide
+Requirments:
+* ability to run EXE files (admin not required)
+* terminal/run
+* file viewer
+
 Install Python from [here](python.org/downloads) (Administrator is not required)
 The way to open Run can vary
 Windows:
