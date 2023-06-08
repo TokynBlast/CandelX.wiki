@@ -5,6 +5,6 @@ To run CandelX, you need to have Python installed (Administrator is not required
 And EXE of CandelX will be released with CandelX Final Version.
 Along with an EXE file.
 
-##Hobby Hobbyist
+## Hobby Hobbyist
 Hobby Hobbyist has been a huge help, from fixing small bugs, to fixing large ones.
 CandelX would not be where it is today without them.
